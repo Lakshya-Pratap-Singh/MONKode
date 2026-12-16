@@ -44,7 +44,7 @@ nav ul a:hover,nav ul a.on{color:var(--tx);border-color:var(--ac)}
 .hero-mark{position:absolute;left:50%;top:50%;width:54%;height:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 0 36px rgba(255,122,26,.30));animation:mark 9s ease-in-out infinite alternate}
 @keyframes mark{to{transform:translate(-50%,-54%)}}
 .fbrand img{display:block;width:min(100%,360px);height:auto}
-.av{background:transparent!important;border:1px solid var(--bd);border-radius:12px!important;width:64px;height:72px!important}.av img{height:48px;width:auto}
+.av img{height:48px;width:auto}
 .why-mark{display:block;width:150px;height:auto;margin-top:24px;opacity:.95}
 @media(max-width:420px){.brand .b-full{display:none}.brand .b-icon{display:block}.brand img{height:40px}}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
@@ -84,8 +84,11 @@ nav ul a:hover,nav ul a.on{color:var(--tx);border-color:var(--ac)}
 .vision{background:var(--bg2);border-block:1px solid var(--bd);position:relative;overflow:hidden}
 .vision:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,26,.20),transparent 65%)}
 .vision .wrap{position:relative;z-index:1}
-.team .card{text-align:left}
-.av{width:64px;height:64px;border-radius:50%;background:var(--cream);color:var(--ink);display:grid;place-items:center;font:700 1.3rem var(--h);margin-bottom:18px}
+.team .card{position:relative;overflow:hidden;text-align:left}
+.team-mark{position:absolute;right:-20px;bottom:-24px;width:150px;height:auto;opacity:.07;pointer-events:none}
+.team .card>:not(.team-mark){position:relative;z-index:1}
+.av{width:64px;height:64px;border:1px solid var(--bd);border-radius:50%;background:var(--cream);color:var(--ink);display:grid;place-items:center;font:700 1.3rem var(--h);margin-bottom:18px;overflow:hidden}
+.av img.profile-photo{width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .team .role{color:var(--ac);font-size:.88rem;margin-bottom:10px}
 .team a.in{display:inline-block;margin-top:6px;font-size:.9rem;border-bottom:1px solid var(--ac)}
 .contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
@@ -282,11 +285,12 @@ const CONFIG={
   email:"ilovesoftoi@gmail.com",     // placeholder: replace with the MONKode business email
   linkedin:"https://www.linkedin.com/", instagram:"https://www.instagram.com/", github:""  // LinkedIn/Instagram are placeholders: replace with your MONKode profile URLs
 };
+// Set image to a Cloudinary URL for a profile photo; leave it empty to use the MONKode logo.
 const TEAM=[
-  {name:"Lakshya Pratap Singh",role:"Product & Technology",bio:"Business Analyst. B Tech",linkedin:"https://www.linkedin.com/in/lakshya-pratap-singh-447430297/"},
-  {name:"Aniket Sharma",role:"Business & Growth",bio:"B Tech",linkedin:""},
-  {name:"Anant Tyagi",role:"Engineering & Development",bio:"B Tech",linkedin:""},
-  {name:"Aditya Karmakar",role:"Design & Strategy",bio:"B Tech",linkedin:""}
+  {name:"Lakshya Pratap Singh",role:"Product & Technology",bio:"Business Analyst. B Tech",linkedin:"https://www.linkedin.com/in/lakshya-pratap-singh-447430297/",image:""},
+  {name:"Aniket Sharma",role:"Business & Growth",bio:"B Tech",linkedin:"",image:""},
+  {name:"Anant Tyagi",role:"Engineering & Development",bio:"B Tech",linkedin:"",image:""},
+  {name:"Aditya Karmakar",role:"Design & Strategy",bio:"B Tech",linkedin:"",image:""}
 ];
 const PROJECTS=[
  {c:"E-commerce Platform",t:"Softoi",d:"An online platform for handmade crochet products, supporting product discovery, online sales and brand presence.",n:"Built to give a handmade brand a clear storefront and online presence."},
@@ -302,8 +306,9 @@ const bg=$("#bg"),menu=$("#menu");
 bg.onclick=()=>{const o=menu.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
 $$("#menu a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");bg.setAttribute("aria-expanded",false)});
 // team
-$("#teamGrid").innerHTML=TEAM.map(m=>`<article class="card rv"><div class="av" aria-hidden="true"><img data-logo="icon" alt=""></div><h3>${m.name}</h3><p class="role">${m.role}</p><p>${m.bio}</p>${m.linkedin?`<a class="in" href="${m.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`:""}</article>`).join("");
+$("#teamGrid").innerHTML=TEAM.map((m,index)=>`<article class="card rv"><img class="team-mark" data-logo="icon" alt="" aria-hidden="true"><div class="av" aria-hidden="true"><img data-logo="icon" data-person="${index}" class="${m.image?"profile-photo":""}" alt=""></div><h3>${m.name}</h3><p class="role">${m.role}</p><p>${m.bio}</p>${m.linkedin?`<a class="in" href="${m.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`:""}</article>`).join("");
 $$("img[data-logo]").forEach(i=>i.src=ASSETS[i.dataset.logo]);
+$$(".profile-photo").forEach(i=>i.src=TEAM[Number(i.dataset.person)].image);
 // social
 const soc=[["WhatsApp",CONFIG.whatsapp&&`https://wa.me/${CONFIG.whatsapp}`],["Email",CONFIG.email&&`mailto:${CONFIG.email}`],["LinkedIn",CONFIG.linkedin],["Instagram",CONFIG.instagram],["GitHub",CONFIG.github]].filter(x=>x[1]);
 const ext=u=>u.startsWith("http")?' target="_blank" rel="noopener"':"";
