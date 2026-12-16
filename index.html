@@ -59,6 +59,7 @@ nav ul a:hover,nav ul a.on{color:var(--tx);border-color:var(--ac)}
 .about p+p{margin-top:16px}
 .cols{display:grid;gap:18px}
 .c3{grid-template-columns:repeat(3,1fr)}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .card{background:var(--bg2);border:1px solid var(--bd);border-radius:10px;padding:28px;transition:.3s}
 .card:hover{border-color:var(--ac);transform:translateY(-4px)}
 .card svg{width:34px;height:34px;stroke:var(--ac);fill:none;stroke-width:1.6;margin-bottom:18px}
@@ -109,14 +110,14 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 dialog h3{font-size:1.6rem;margin:6px 0 12px}dialog p{color:var(--mu);margin-bottom:12px}dialog .acts{margin-top:20px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(max-width:960px){
-.hero .wrap,.about,.split,.contact{grid-template-columns:1fr}.c3{grid-template-columns:1fr 1fr}
+.hero .wrap,.about,.split,.contact{grid-template-columns:1fr}.c3,.c4{grid-template-columns:1fr 1fr}
 .steps{grid-template-columns:1fr;gap:26px}.steps:before{top:0;bottom:0;left:22px;right:auto;width:1px;height:auto}.step{padding:0 0 0 66px}.step i{position:absolute;left:0;top:0;margin:0}
 .fg{grid-template-columns:1fr 1fr}.why b{min-width:0}.why li{flex-direction:column;gap:4px}
 .burger{display:block}
 nav ul{position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--bd);flex-direction:column;gap:0;padding:8px 24px 18px;display:none}
 nav ul.open{display:flex}nav ul a{display:block;padding:12px 0}
 .nav-r .btn{display:none}}
-@media(max-width:620px){section{padding:76px 0}.c3,.row,.fg{grid-template-columns:1fr}}
+@media(max-width:620px){section{padding:76px 0}.c3,.c4,.row,.fg{grid-template-columns:1fr}}
 .ctsec{position:relative;overflow:hidden;border-top:1px solid var(--bd)}
 .ctsec:before{content:"";position:absolute;width:640px;height:640px;left:-200px;top:-160px;background:radial-gradient(circle,rgba(255,122,26,.16),transparent 65%);pointer-events:none}
 .ct{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;border:1px solid var(--bd);border-radius:22px;overflow:hidden;background:linear-gradient(150deg,#161A22,#0B0D10 60%);box-shadow:0 30px 80px rgba(0,0,0,.45)}
@@ -231,7 +232,7 @@ nav ul.open{display:flex}nav ul a{display:block;padding:12px 0}
 
 <section class="team" id="team"><div class="wrap">
 <h2 class="rv">THE MINDS BEHIND THE CODE.</h2>
-<div class="cols c3" style="margin-top:40px" id="teamGrid"></div>
+<div class="cols c4" style="margin-top:40px" id="teamGrid"></div>
 </div></section>
 
 <section id="contact" class="ctsec"><div class="wrap">
@@ -284,7 +285,8 @@ const CONFIG={
 const TEAM=[
   {name:"Name to be added",role:"Product & Technology",bio:"Short introduction to be added.",linkedin:""},
   {name:"Name to be added",role:"Business & Growth",bio:"Short introduction to be added.",linkedin:""},
-  {name:"Name to be added",role:"Engineering & Development",bio:"Short introduction to be added.",linkedin:""}
+  {name:"Name to be added",role:"Engineering & Development",bio:"Short introduction to be added.",linkedin:""},
+  {name:"Name to be added",role:"Design & Strategy",bio:"Short introduction to be added.",linkedin:""}
 ];
 const PROJECTS=[
  {c:"E-commerce Platform",t:"Softoi",d:"An online platform for handmade crochet products, supporting product discovery, online sales and brand presence.",n:"Built to give a handmade brand a clear storefront and online presence."},
