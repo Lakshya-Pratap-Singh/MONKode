@@ -29,11 +29,12 @@ nav ul a:hover,nav ul a.on{background:rgba(255,122,26,.14);color:var(--tx)}
 .panel:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,var(--ac),transparent);opacity:.55}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}.ph a{color:var(--ac);font-size:.85rem}
 .sub{color:var(--mu);font-size:.88rem;margin-bottom:16px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:380px;background:radial-gradient(500px 300px at 80% 60%,rgba(255,122,26,.22),transparent 70%),linear-gradient(160deg,var(--p2),var(--p))}
+.hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;min-height:380px;background:linear-gradient(90deg,rgba(7,8,10,.94) 0%,rgba(7,8,10,.78) 48%,rgba(7,8,10,.18) 100%),url("assets/monkode-hero.png") center 56%/cover no-repeat}
+.hero>div:first-child{max-width:min(80%,620px)}
 .chip{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,122,26,.45);background:rgba(255,122,26,.08);color:var(--cr);border-radius:99px;padding:5px 14px;font-size:.78rem;margin-bottom:18px}.chip:before{content:"★";color:var(--ac)}
 .hero h1{font-size:clamp(2rem,4.3vw,3.3rem);margin-bottom:16px}.hero .lead{color:#C9CDD3;max-width:30em}
 .motto{font:700 .95rem var(--h);letter-spacing:.22em;color:var(--cr);margin:18px 0 22px}.cta{display:flex;gap:12px;flex-wrap:wrap}
-.lap{transform:perspective(1000px) rotateY(-14deg) rotateX(3deg);filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
+.lap{display:none}
 .scr{aspect-ratio:16/10;border:7px solid #1D2026;border-radius:12px;background:radial-gradient(circle at 50% 60%,rgba(255,122,26,.35),#0A0B0D 65%);display:grid;place-items:center;box-shadow:0 0 60px rgba(255,122,26,.25)}
 .scr img{width:30%;filter:drop-shadow(0 0 24px rgba(255,122,26,.5))}
 .bas{height:11px;width:112%;margin:0 -6%;background:linear-gradient(#3A3E46,#1B1D22);border-radius:0 0 14px 14px}
@@ -66,9 +67,9 @@ footer{border-top:1px solid var(--bd);margin-top:26px;padding:34px 0 24px;backgr
 .soc{display:flex;gap:8px}.soc a{width:40px;height:40px;border:1px solid var(--bd);border-radius:10px;display:grid;place-items:center}.soc a:hover{background:var(--ac)}.soc a:hover svg{stroke:#0B0D10}
 .copy{margin-top:22px;color:var(--mu);font-size:.8rem}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
-@media(max-width:1020px){.bento,.hero,.ct{grid-template-columns:1fr}.lap{max-width:420px;margin:auto}.team{grid-template-columns:1fr 1fr}.burger{display:block}
+@media(max-width:1020px){.bento,.hero,.ct{grid-template-columns:1fr}.team{grid-template-columns:1fr 1fr}.burger{display:block}
 nav ul{position:absolute;top:68px;left:20px;right:20px;flex-direction:column;border-radius:14px;background:var(--p);display:none;padding:8px}nav ul.open{display:flex}.nav-r .btn{display:none}}
-@media(max-width:640px){.fp,.team,.r2{grid-template-columns:1fr}.strip,.stats{grid-template-columns:1fr 1fr;gap:12px}.strip div,.stats div{border:0}.panel{padding:20px}}
+@media(max-width:640px){.fp,.team,.r2{grid-template-columns:1fr}.strip,.stats{grid-template-columns:1fr 1fr;gap:12px}.strip div,.stats div{border:0}.panel{padding:20px}.hero{min-height:420px;background-image:linear-gradient(90deg,rgba(7,8,10,.9),rgba(7,8,10,.82)),url("assets/monkode-hero.png");background-position:45% center}.hero>div:first-child{max-width:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style></head><body>
 <header><div class="wrap"><nav aria-label="Primary">
