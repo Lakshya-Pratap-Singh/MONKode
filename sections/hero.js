@@ -255,7 +255,7 @@
       z-index: 4;
       right: clamp(10px, 3vw, 56px);
       top: 50%;
-      width: min(44vw, 670px);
+      width: min(48vw, 740px);
       opacity: 1;
       visibility: visible;
       pointer-events: none;
@@ -268,11 +268,12 @@
       position: relative;
       transform-style: preserve-3d;
       transform-origin: 50% 100%;
-      --rx: 10deg;
-      --ry: -22deg;
-      --rz: -2.5deg;
-      --sc: 0.84;
-      transform: rotateX(var(--rx)) rotateY(var(--ry)) rotateZ(var(--rz)) scale(var(--sc));
+      --rx: 6deg;
+      --ry: -18deg;
+      --rz: -2.2deg;
+      --tz: -220px;
+      --sc: 1.06;
+      transform: translateZ(var(--tz)) rotateX(var(--rx)) rotateY(var(--ry)) rotateZ(var(--rz)) scale(var(--sc));
     }
     #hero .mk-glow {
       position: absolute;
@@ -286,7 +287,7 @@
       left: 4%;
       right: 4%;
       top: 100%;
-      margin-top: calc(min(44vw, 670px) * 0.08);
+      margin-top: calc(min(48vw, 740px) * 0.08);
       height: 40px;
       filter: blur(14px);
       background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.8), transparent 70%);
@@ -416,16 +417,16 @@
     /* Base (lies flat, extends toward the viewer) */
     #hero .mk-base {
       position: absolute;
-      left: -5%;
+      left: -2%;
       top: 100%;
-      width: 110%;
+      width: 104%;
       aspect-ratio: 1 / 0.6;
       transform-origin: 50% 0;
       --fold: 0deg;
       --ksc: 1;
       transform: rotateX(calc(90deg + var(--fold))) scaleY(var(--ksc));
       transform-style: preserve-3d;
-      border-radius: 4px 4px 22px 22px;
+      border-radius: 4px 4px 10px 10px;
       background: linear-gradient(180deg, #9a9da5 0%, #c9ccd2 18%, #b3b6bd 100%);
       box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
     }
@@ -475,14 +476,14 @@
     }
     #hero .mk-edge {
       position: absolute;
-      left: 0;
-      right: 0;
+      left: 8px;
+      right: 8px;
       top: 100%;
-      height: 14px;
+      height: 12px;
       transform-origin: 50% 0;
       transform: rotateX(-90deg);
       background: linear-gradient(#8d9098, #55575e);
-      border-radius: 0 0 18px 18px;
+      border-radius: 0 0 8px 8px;
     }
 
     /* Bottom Progress Rail */
@@ -744,7 +745,8 @@ function Mq() {
         rigRef.current.style.setProperty('--rx', (6 * tilt).toFixed(2) + 'deg');
         rigRef.current.style.setProperty('--ry', (-18 * tilt).toFixed(2) + 'deg');
         rigRef.current.style.setProperty('--rz', (-2.2 * tilt).toFixed(2) + 'deg');
-        rigRef.current.style.setProperty('--sc', (1.18 - 0.18 * straight).toFixed(4));
+        rigRef.current.style.setProperty('--tz', (-220 * tilt).toFixed(1) + 'px');
+        rigRef.current.style.setProperty('--sc', (1.06 - 0.06 * straight).toFixed(4));
       }
       if (baseRef.current) {
         var bOp = 1 - kHide;
