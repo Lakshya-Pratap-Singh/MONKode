@@ -926,17 +926,17 @@ function FJ() {
     children: [(0, B.jsx)(`div`,
     {
       style: {
-        maxWidth: 1160, margin: `80px auto 0`, padding: `0 28px`
+        maxWidth: 1160, margin: `52px auto 0`, padding: `0 24px`
       },
       children: (0, B.jsxs)(`div`,
       {
         style: {
-          borderRadius: 24, overflow: `hidden`, display: `grid`, gridTemplateColumns: `1fr 1fr`, minHeight: 320, border: `1px solid var(--border)`
+          borderRadius: 20, overflow: `hidden`, display: `grid`, gridTemplateColumns: `1fr 1fr`, minHeight: 280, border: `1px solid var(--border)`
         },
         className: `cta-split`, children: [(0, B.jsxs)(`div`,
         {
           style: {
-            background: `var(--orange)`, padding: `56px 48px`, display: `flex`, flexDirection: `column`, justifyContent: `center`, position: `relative`, overflow: `hidden`
+            background: `var(--orange)`, padding: `40px 36px`, display: `flex`, flexDirection: `column`, justifyContent: `center`, position: `relative`, overflow: `hidden`
           },
           children: [(0, B.jsx)(`div`,
           {
@@ -946,7 +946,7 @@ function FJ() {
           }), (0, B.jsx)(`div`,
           {
             className: `pill`, style: {
-              background: `rgba(255,255,255,0.15)`, borderColor: `rgba(255,255,255,0.3)`, color: `white`, marginBottom: 24, width: `fit-content`
+              background: `rgba(255,255,255,0.15)`, borderColor: `rgba(255,255,255,0.3)`, color: `white`, marginBottom: 16, width: `fit-content`
             },
             children: `Book a Consultation`
           }), (0, B.jsx)(`style`,
@@ -955,7 +955,7 @@ function FJ() {
           }), (0, B.jsxs)(`h2`,
           {
             style: {
-              fontFamily: `'Bricolage Grotesque', sans-serif`, fontWeight: 800, fontSize: `clamp(2.2rem, 3.8vw, 3.4rem)`, color: `white`, marginBottom: 32, lineHeight: 1.08, letterSpacing: `-0.03em`
+              fontFamily: `'Bricolage Grotesque', sans-serif`, fontWeight: 800, fontSize: `clamp(2.2rem, 3.8vw, 3.4rem)`, color: `white`, marginBottom: 22, lineHeight: 1.08, letterSpacing: `-0.03em`
             },
             children: [`Turn Ideas Into`, (0, B.jsx)(`br`,
             {
@@ -972,7 +972,7 @@ function FJ() {
                 scale: .96
               },
               style: {
-                fontSize: 15, padding: `14px 32px`, width: `fit-content`
+                fontSize: 15, padding: `12px 26px`, width: `fit-content`
               },
               children: `Start a Product`
             })
@@ -980,7 +980,7 @@ function FJ() {
         }), (0, B.jsxs)(`div`,
         {
           style: {
-            background: `var(--card)`, position: `relative`, overflow: `hidden`, padding: 20
+            background: `var(--card)`, position: `relative`, overflow: `hidden`, padding: 16
           },
           children: [(0, B.jsx)(`div`,
           {
@@ -1002,14 +1002,14 @@ function FJ() {
     }), (0, B.jsx)(`div`,
     {
       style: {
-        padding: `60px 0 40px`
+        padding: `44px 0 28px`
       },
       children: (0, B.jsxs)(`div`,
       {
         className: `container`, children: [(0, B.jsxs)(`div`,
         {
           style: {
-            display: `grid`, gridTemplateColumns: `2fr 1fr 1fr 1fr`, gap: 48, marginBottom: 48
+            display: `grid`, gridTemplateColumns: `2fr 1fr 1fr 1fr`, gap: 32, marginBottom: 32
           },
           className: `footer-cols`, children: [(0, B.jsxs)(`div`,
           {
@@ -1017,7 +1017,7 @@ function FJ() {
             children: [(0, B.jsxs)(`div`,
             {
               style: {
-                display: `flex`, alignItems: `center`, gap: 10, marginBottom: 20
+                display: `flex`, alignItems: `center`, gap: 10, marginBottom: 14
               },
               children: [(0, B.jsx)(`div`,
               {
@@ -1084,7 +1084,7 @@ function FJ() {
             children: [(0, B.jsx)(`h4`,
             {
               style: {
-                fontSize: 12, fontWeight: 700, color: `var(--text3)`, letterSpacing: `0.08em`, textTransform: `uppercase`, marginBottom: 20
+                fontSize: 12, fontWeight: 700, color: `var(--text3)`, letterSpacing: `0.08em`, textTransform: `uppercase`, marginBottom: 14
               },
               children: e.title
             }), (0, B.jsx)(`ul`,
@@ -1095,7 +1095,7 @@ function FJ() {
               children: e.links.map(e =>  (0, B.jsx)(`li`,
               {
                 style: {
-                  marginBottom: 12
+                  marginBottom: 8
                 },
                 children: (0, B.jsx)(G.a,
                 {
@@ -1115,7 +1115,7 @@ function FJ() {
         }), (0, B.jsxs)(`div`,
         {
           style: {
-            borderTop: `1px solid var(--border)`, paddingTop: 28, display: `flex`, justifyContent: `space-between`, alignItems: `center`, flexWrap: `wrap`, gap: 16
+            borderTop: `1px solid var(--border)`, paddingTop: 20, display: `flex`, justifyContent: `space-between`, alignItems: `center`, flexWrap: `wrap`, gap: 12
           },
           children: [(0, B.jsx)(`p`,
           {
@@ -1126,7 +1126,7 @@ function FJ() {
           }), (0, B.jsx)(`div`,
           {
             style: {
-              display: `flex`, gap: 24
+              display: `flex`, gap: 18
             },
             children: [`Privacy Policy`, `Terms of Service`].map(e =>  (0, B.jsx)(`a`,
             {
@@ -1143,7 +1143,7 @@ function FJ() {
     {
       children: `
         @media(max-width:860px){.cta-split{grid-template-columns:1fr!important}.footer-cols{grid-template-columns:1fr 1fr!important}}
-        @media(max-width:560px){.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 20px!important}.footer-brand{grid-column:1/-1}.footer-resource-column{display:none!important}}
+        @media(max-width:560px){.cta-split{border-radius:16px!important}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 16px!important}.footer-brand{grid-column:1/-1}.footer-resource-column{display:none!important}}
       `
     })]
   })
