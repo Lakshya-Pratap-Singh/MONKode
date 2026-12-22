@@ -448,9 +448,6 @@ function eJ() {
               children: [(0, B.jsx)(`p`,
               {
                 className: `ab-quote-text`, children: `Every business deserves a great online presence — regardless of how technical they are.`
-              }), (0, B.jsx)(`p`,
-              {
-                className: `ab-quote-sub`, children: `We work with founders, shop owners, clinics, agencies, and enterprises — anyone who wants a digital presence that actually works and drives real results.`
               })]
             })]
           }), (0, B.jsx)(`div`,

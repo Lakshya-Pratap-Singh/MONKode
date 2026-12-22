@@ -272,12 +272,6 @@ function Kq() {
             },
             children: `Drive Real Growth`
           })]
-        }), (0, B.jsx)(`p`,
-        {
-          style: {
-            color: `var(--text2)`, maxWidth: 560, margin: `0 auto`, fontSize: `1.05rem`, lineHeight: 1.8
-          },
-          children: `From concept to launch and beyond — we craft digital experiences that convert visitors into loyal customers.`
         })]
       }), (0, B.jsxs)(G.div,
       {

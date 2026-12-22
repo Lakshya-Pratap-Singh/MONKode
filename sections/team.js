@@ -66,12 +66,6 @@ function MKTeam() {
             },
             children: `the Code`
           })]
-        }), (0, B.jsx)(`p`,
-        {
-          style: {
-            color: `var(--text2)`, fontSize: 16, lineHeight: 1.75
-          },
-          children: `The people building products, strategy, design, and client partnerships at MONKode.`
         })]
       }), (0, B.jsx)(`div`,
       {

@@ -593,10 +593,7 @@ function pJ() {
           })]
         }), (0, B.jsxs)(`div`,
         {
-          className: `pf-header-right`, children: [(0, B.jsx)(`p`,
-          {
-            className: `pf-subtitle`, children: `Real results for real businesses — from startups to enterprise.`
-          }), (0, B.jsx)(`div`,
+          className: `pf-header-right`, children: [(0, B.jsx)(`div`,
           {
             className: `pf-filters`, children: aJ.map(n =>  {
               let r = e === n; return (0, B.jsxs)(G.button,

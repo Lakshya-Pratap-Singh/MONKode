@@ -237,12 +237,6 @@ function iJ() {
             },
             children: `Zero Stress`
           })]
-        }), (0, B.jsx)(`p`,
-        {
-          style: {
-            color: `var(--text2)`, maxWidth: 480, margin: `0 auto`, fontSize: `1.05rem`, lineHeight: 1.8
-          },
-          children: `We've made working with us as easy as possible — even if you've never hired a web agency before.`
         })]
       }), (0, B.jsxs)(`div`,
       {

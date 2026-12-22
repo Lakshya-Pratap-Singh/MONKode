@@ -153,12 +153,6 @@ function yJ() {
             },
             children: `Who Value Focus`
           })]
-        }), (0, B.jsx)(`p`,
-        {
-          style: {
-            color: `var(--text2)`, maxWidth: 520, margin: `0 auto`, fontSize: `1.05rem`, lineHeight: 1.8
-          },
-          children: `From solo professionals to growing teams, people rely on MONKode to stay organized, focused, and productive.`
         })]
       }), (0, B.jsx)(G.div,
       {

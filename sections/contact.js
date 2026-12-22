@@ -136,12 +136,6 @@ function DJ() {
             },
             children: `Extraordinary`
           })]
-        }), (0, B.jsx)(`p`,
-        {
-          style: {
-            color: `var(--text2)`, fontSize: `0.95rem`, maxWidth: 440, margin: `0 auto`, lineHeight: 1.6
-          },
-          children: `Share your vision and we'll craft a solution that exceeds expectations.`
         })]
       }), (0, B.jsxs)(`div`,
       {

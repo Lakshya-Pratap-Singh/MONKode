@@ -111,10 +111,7 @@ function wJ(e) {
             })]
           }), (0, B.jsxs)(`div`,
           {
-            className: `bg-masthead-right`, children: [(0, B.jsx)(`p`,
-            {
-              className: `bg-subtitle`, children: `Actionable playbooks on custom software, high-converting websites, and automation built for modern teams.`
-            }), (0, B.jsxs)(G.button,
+            className: `bg-masthead-right`, children: [(0, B.jsxs)(G.button,
             {
               className: `btn btn-dark`, whileHover: {
                 scale: 1.03
