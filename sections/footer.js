@@ -1013,6 +1013,7 @@ function FJ() {
           },
           className: `footer-cols`, children: [(0, B.jsxs)(`div`,
           {
+            className: `footer-brand`,
             children: [(0, B.jsxs)(`div`,
             {
               style: {
@@ -1079,6 +1080,7 @@ function FJ() {
             title: `Resource`, links: [`Get a Quote`, `ilovesoftoi@gmail.com`, `+91 79734 58081`, `India`]
           }].map(e =>  (0, B.jsxs)(`div`,
           {
+            className: `footer-link-column ${e.title===`Resource`?`footer-resource-column`:``}`,
             children: [(0, B.jsx)(`h4`,
             {
               style: {
@@ -1141,7 +1143,7 @@ function FJ() {
     {
       children: `
         @media(max-width:860px){.cta-split{grid-template-columns:1fr!important}.footer-cols{grid-template-columns:1fr 1fr!important}}
-        @media(max-width:560px){.footer-cols{grid-template-columns:1fr!important}}
+        @media(max-width:560px){.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 20px!important}.footer-brand{grid-column:1/-1}.footer-resource-column{display:none!important}}
       `
     })]
   })
