@@ -358,27 +358,12 @@
         linear-gradient(160deg, #0c0704 0%, #050505 60%, #120904 100%);
       pointer-events: none;
     }
-    #hero #mk-scr-logo .mk-logo-row {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    #hero #mk-scr-logo .mk-logo-word {
-      font-size: clamp(1.35rem, 2.6vw, 2.2rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: #f4f4f4;
-    }
-    #hero #mk-scr-logo .mk-logo-word em {
-      font-style: normal;
-      color: var(--orange);
-    }
-    #hero #mk-scr-logo .mk-logo-sub {
-      margin-top: 8px;
-      font-size: clamp(0.55rem, 0.8vw, 0.72rem);
-      font-weight: 600;
-      letter-spacing: 0.24em;
-      color: rgba(255, 255, 255, 0.65);
+    #hero #mk-scr-logo .mk-brand-image {
+      display: block;
+      width: 84%;
+      max-width: 620px;
+      max-height: 72%;
+      object-fit: contain;
     }
     #hero .mk-back {
       transform: rotateY(180deg);
@@ -883,35 +868,15 @@ function Mq() {
                         (0, B.jsxs)('div', {
                           className: 'mk-scr',
                           children: [
-                            /* Initial MONKode Logo Screen (matches bg laptop before graph draws) */
-                            (0, B.jsxs)('div', {
+                            /* Initial MONKode logo screen before the graph draws */
+                            (0, B.jsx)('div', {
                               id: 'mk-scr-logo',
                               ref: logoScrRef,
-                              children: [
-                                (0, B.jsxs)('div', {
-                                  className: 'mk-logo-row',
-                                  children: [
-                                    (0, B.jsxs)('svg', {
-                                      width: 44,
-                                      height: 44,
-                                      viewBox: '0 0 40 40',
-                                      fill: 'none',
-                                      children: [
-                                        (0, B.jsx)('path', { d: 'M4 32V12l9 9 7-13 7 13 9-9v20h-6V24l-3 3-7-12-7 12-3-3v8z', fill: '#ff6b12' }),
-                                        (0, B.jsx)('path', { d: 'M20 4c6 0 11 3 14 8-4-2-9-2-14 0-5-2-10-2-14 0 3-5 8-8 14-8z', fill: '#f4f4f4' })
-                                      ]
-                                    }),
-                                    (0, B.jsxs)('div', {
-                                      className: 'mk-logo-word',
-                                      children: ['MON', (0, B.jsx)('em', { children: 'Kode' })]
-                                    })
-                                  ]
-                                }),
-                                (0, B.jsx)('div', {
-                                  className: 'mk-logo-sub',
-                                  children: 'FOCUSED · INNOVATIVE · RELIABLE'
-                                })
-                              ]
+                              children: (0, B.jsx)('img', {
+                                className: 'mk-brand-image',
+                                src: 'assets/monkode-logo-tagline.png',
+                                alt: 'MONKode — Focused, Innovative, Reliable'
+                              })
                             }),
 
         /* Hero Analytics Graph: line-by-line SVG draw -> half data (Think) -> full data (Build) */
