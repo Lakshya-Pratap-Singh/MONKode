@@ -150,6 +150,24 @@ h1,h2,h3,h4 {
   transform:translateY(-3px)
 }
 
+.monkode-watermark-tile {
+  position:relative;
+  isolation:isolate
+}
+
+.monkode-watermark-tile::after {
+  content:"";
+  position:absolute;
+  right:14px;
+  bottom:14px;
+  width:56px;
+  aspect-ratio:1;
+  background:url("../logo.png") center/contain no-repeat;
+  opacity:.055;
+  pointer-events:none;
+  z-index:-1
+}
+
 .orange-glow {
   pointer-events:none;
   background:radial-gradient(circle,#f973161f 0%,#0000 70%);

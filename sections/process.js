@@ -372,7 +372,7 @@ function iJ() {
           })
         }), (0, B.jsx)(`div`,
         {
-          className: `pw-panel`, children: (0, B.jsx)(V,
+          className: `pw-panel monkode-watermark-tile`, children: (0, B.jsx)(V,
           {
             mode: `wait`, children: (0, B.jsxs)(G.div,
             {
@@ -497,7 +497,7 @@ function iJ() {
         className: `pw-mobile`, children: tJ.map((e, r) =>  {
           let a = n === r, o = nJ(e.color); return (0, B.jsxs)(G.div,
           {
-            className: `pw-m-card`, onClick: () => c(r), initial: {
+            className: `pw-m-card monkode-watermark-tile`, onClick: () => c(r), initial: {
               opacity: 0, y: 20
             },
             animate: t ? {

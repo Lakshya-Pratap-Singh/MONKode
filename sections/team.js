@@ -74,7 +74,7 @@ function MKTeam() {
         },
         children: MK_TEAM.map((m, i) =>  (0, B.jsxs)(G.div,
         {
-          className: `card-base`, initial: {
+          className: `card-base monkode-watermark-tile`, initial: {
             opacity: 0, y: 28
           },
           animate: t ? {

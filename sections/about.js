@@ -454,7 +454,7 @@ function eJ() {
           {
             className: `ab-values`, children: Qq.map((e, n) =>  (0, B.jsxs)(G.div,
             {
-              className: `ab-value-card ${o===n?`ab-vc-active`:``}`, initial: {
+              className: `ab-value-card monkode-watermark-tile ${o===n?`ab-vc-active`:``}`, initial: {
                 opacity: 0, y: 20
               },
               animate: t ? {

@@ -362,7 +362,7 @@ function yJ() {
             children: [ ... hJ,  ... hJ,  ... hJ].map((e, t) =>  {
               let n = gJ(e.color), r = i === t; return (0, B.jsxs)(G.div,
               {
-                className: `tm-scroll-card`, onMouseEnter: () => a(t), onMouseLeave: () => a(null), whileHover: {
+                className: `tm-scroll-card monkode-watermark-tile`, onMouseEnter: () => a(t), onMouseLeave: () => a(null), whileHover: {
                   y: -4
                 },
                 style: {
